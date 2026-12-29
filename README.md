@@ -8,6 +8,7 @@ Copy a folder into your agent's skills directory and the agent loads it from its
 | Skill | What it does |
 | --- | --- |
 | [call-it](call-it/SKILL.md) | Generates memorable, durable names for products, repos, CLIs, and tools using Watkins' SMILE and SCRATCH filters and Altman's tactile naming heuristics without AI naming slop. |
+| [glint](glint/SKILL.md) | Applies a minimal, Apple-calibrated design system for app icons, geometric mascots, Liquid Glass mobile UI, iOS 26/27 redesigns, typography, and showcase boards. |
 | [microinteractions](microinteractions/SKILL.md) | Builds restrained, tactile UI microinteractions with exact physical timing curves, zero layout shift, accessibility guardrails, and shadcn install commands. |
 | [svg-motion-comic](svg-motion-comic/SKILL.md) | Converts multi-panel comic SVGs, manga pages, and storyboards into animated vertical motion videos (9:16 MP4) with camera choreography, bubble pops, and synthesized audio. |
 | [ui-geist-pixel](ui-geist-pixel/SKILL.md) | Builds interfaces with a terminal-tool aesthetic: sharp monochrome, pixel-display headings, 24px pixel icons, one accent color. |
