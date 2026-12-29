@@ -13,7 +13,7 @@ Copy a folder into your agent's skills directory and the agent loads it from its
 | [ui-geist-pixel](ui-geist-pixel/SKILL.md) | Builds interfaces with a terminal-tool aesthetic: sharp monochrome, pixel-display headings, 24px pixel icons, one accent color. |
 | [ux-design](ux-design/SKILL.md) | Applies 20 cognitive and UX laws to layouts, navigation, forms, and dashboards to reduce effort and mistakes. |
 | [website-clarity](website-clarity/SKILL.md) | Builds or audits landing pages through an anti-slop 4-step pipeline: clarity and writing-core for copy, stitch-design-taste for visual tokens, modern-web-guidance for standards, and interaction-design for tactile polish. |
-| [write-like-me](write-like-me/SKILL.md) | Drafts and rewrites emails, outreach DMs, and application messages in a fast-typed human voice: sentence-start caps only, lowercase proper nouns and tech terms, short fragments, and 2-3 comma slips. |
+| [write-like-me](write-like-me/SKILL.md) | Drafts emails, replies, outreach DMs, and agent-sent messages in a fast-typed human voice: sentence-start caps only, lowercase names and tech terms, no stiff corporate phrases, and length-scaled comma slips. |
 | [writing-core](writing-core/SKILL.md) | Chains voice DNA distillation, structure (business and dev formats), commercial persuasion, and AI-tell removal with style-whitelist protection to draft copy that sounds like a human builder. |
 | [writing-that-works](writing-that-works/SKILL.md) | Drafts and edits business prose so the reader knows what to do, by when, and why. Merges Thompson's clarity rules, Roman and Raphaelson's effectiveness rules, and Ogilvy's persuasion rules into one file. |
 
