@@ -18,6 +18,20 @@
 * Do not write code comments in the codebase, and do not use academic writing.
 * For any GPU requirements, ask me if you can use `colab-cli` (alias `colab`), or use the `kaggle-runner` skill for multiple parallel GPU experiments or training.
 
+## Performance
+
+Do the hard, right thing.
+Reject workarounds, embrace the pain, and fix root causes.
+Caching, timeouts, limits, caps are a crutch until the code is fast.
+
+Push to the limits of physics.
+On hot paths and scale, never accept the first working result.
+Compute hardware limits in bandwidth, cycles, cores or frame time, iterate hard until near them, and keep only measured gains.
+Leave cold bugfixes simple.
+
+I want 100% performance.
+Not even 99% is acceptable.
+
 ## Content (use humanizer skill)
 
 Whenever writing any content that is not code, use the `humanizer` skill.
